@@ -94,16 +94,16 @@ DEFAULT_EDGE_HOSTS = [
     "stores.staples.com:443",
     "cf-cname.xingpingcn.top:443",
     # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
-    "saas.sin.fan:8443",
-    "cf.090227.xyz:8443",
-    "cloudflare.182682.xyz:8443",
-    "cf.877774.xyz:8443",
-    "cf.0sm.com:8443",
+    "cdn.7zz.cn:8443",
+    "www.dbs.com.sg:8443",
+    "www.sage.com:8443",
     "openai.com:8443",
-    "www.shopify.com:8443",
-    "www.visa.com.sg:8443",
-    "icook.tw:8443",
-    "ip.sb:8443",
+    "m.iyf.tv:8443",
+    "www.gov.il:8443",
+    "www.sloomb.com:8443",
+    "jobsdb.com:8443",
+    "kickstarter.com:8443",
+    "www.akasantech.com:8443",
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
